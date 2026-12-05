@@ -4,7 +4,7 @@
 An end-to-end SQL data cleaning and business intelligence project analyzing multi-year retail transaction records (`retail_analytics.db`). Drawing on 20 years of brick-and-mortar retail operations experience, this analysis translates raw POS and order-fulfillment data into actionable recommendations for protecting profit margins, optimizing discount thresholds, streamlining shipping workflows, and retaining high-value customers.
 
 **Tools Used:** SQLite, DB Browser for SQLite, SQL (Window Functions, CTEs, Date/String Manipulation, Conditional Aggregation)
-![Net Profit by Discount Tier](discount_profit_impact.png)
+
 ---
 
 ## Business Problems Addressed
